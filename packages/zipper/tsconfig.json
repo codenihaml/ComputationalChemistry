@@ -2,8 +2,7 @@
   "extends": "@extension/tsconfig/module",
   "compilerOptions": {
     "baseUrl": ".",
-    "outDir": "dist",
-    "types": ["chrome", "node"]
+    "outDir": "dist"
   },
   "include": ["index.mts", "lib"]
 }
