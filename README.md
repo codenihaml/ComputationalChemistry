@@ -10,14 +10,14 @@
 ![](https://img.shields.io/badge/Typescript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![](https://badges.aleen42.com/src/vitejs.svg)
 
-![GitHub action badge](https://github.com/Jonghakseo/chrome-extension-boilerplate-react-vite/actions/workflows/build-zip.yml/badge.svg)
-![GitHub action badge](https://github.com/Jonghakseo/chrome-extension-boilerplate-react-vite/actions/workflows/lint.yml/badge.svg)
+![GitHub action badge](https://github.com/Jonghakseo/R2CNN/actions/workflows/build-zip.yml/badge.svg)
+![GitHub action badge](https://github.com/Jonghakseo/R2CNN/actions/workflows/lint.yml/badge.svg)
 
-<img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/Jonghakseo/chrome-extension-boilerplate-react-viteFactions&count_bg=%23#222222&title_bg=%23#454545&title=😀&edge_flat=true" alt="hits"/>
+<img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/Jonghakseo/R2CNNFactions&count_bg=%23#222222&title_bg=%23#454545&title=😀&edge_flat=true" alt="hits"/>
 <a href="https://discord.gg/4ERQ6jgV9a" target="_blank"><img src="https://discord.com/api/guilds/1263404974830915637/widget.png"/></a>
 
 > This boilerplate
-> has [Legacy version](https://github.com/Jonghakseo/chrome-extension-boilerplate-react-vite/tree/legacy)
+> has [Legacy version](https://github.com/Jonghakseo/R2CNN/tree/legacy)
 
 </div>
 
@@ -29,7 +29,7 @@
 >
 > https://github.com/user-attachments/assets/3b8e189f-6443-490e-a455-4f9570267f8c
 
-## Table of Contents
+# R2CNN
 
 - [Intro](#intro)
 - [Features](#features)
@@ -78,7 +78,7 @@ the build speed and development experience by using Vite and Turborepo.
 
    **This will set the EOL (End of line) character to be the same as on Linux/macOS. Without this, our bash script won't
    work, and you will have conflicts with developers on Linux/macOS.**
-2. Clone this repository.( ```git clone https://github.com/Jonghakseo/chrome-extension-boilerplate-react-vite``` )
+2. Clone this repository.( ```git clone https://github.com/Jonghakseo/R2CNN``` )
 3. Ensure your node version is >= than in `.nvmrc` file, recommend to
    use [nvm](https://github.com/nvm-sh/nvm?tab=readme-ov-file#intro)
 4. Edit `/packages/i18n/locales/`{your locale(s)}/`messages.json`
@@ -93,7 +93,7 @@ Then, depending on the target browser:
 
 1. Run:
     - Dev: `pnpm dev` (on Windows, you should run as administrator;
-      see [issue#456](https://github.com/Jonghakseo/chrome-extension-boilerplate-react-vite/issues/456))
+      see [issue#456](https://github.com/Jonghakseo/R2CNN/issues/456))
     - Prod: `pnpm build`
 2. Open in browser - `chrome://extensions`
 3. Check - <kbd>Developer mode</kbd>
@@ -216,9 +216,9 @@ Other useful packages:
 If saving source files doesn't cause the extension HMR code to trigger a reload of the browser page, try this:
 
 1. Ctrl+C the development server and restart it (`pnpm run dev`)
-2. If you get a [`grpc` error](https://github.com/Jonghakseo/chrome-extension-boilerplate-react-vite/issues/612),
+2. If you get a [`grpc` error](https://github.com/Jonghakseo/R2CNN/issues/612),
    [kill the
-   `turbo` process](https://github.com/Jonghakseo/chrome-extension-boilerplate-react-vite/issues/612#issuecomment-2518982339)
+   `turbo` process](https://github.com/Jonghakseo/R2CNN/issues/612#issuecomment-2518982339)
    and run `pnpm dev` again.
 
 ## Community
@@ -238,11 +238,11 @@ Also, suggest new features or share any challenges you've faced while developing
 
 ## Star History <a name="star-history"></a>
 
-<a href="https://star-history.com/#Jonghakseo/chrome-extension-boilerplate-react-vite&Date">
+<a href="https://star-history.com/#Jonghakseo/R2CNN&Date">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Jonghakseo/chrome-extension-boilerplate-react-vite&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Jonghakseo/chrome-extension-boilerplate-react-vite&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Jonghakseo/chrome-extension-boilerplate-react-vite&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Jonghakseo/R2CNN&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Jonghakseo/R2CNN&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Jonghakseo/R2CNN&type=Date" />
  </picture>
 </a>
 
@@ -250,8 +250,8 @@ Also, suggest new features or share any challenges you've faced while developing
 
 This Boilerplate is made possible thanks to all of its contributors.
 
-<a href="https://github.com/Jonghakseo/chrome-extension-boilerplate-react-vite/graphs/contributors">
-  <img width="500px" src="https://contrib.rocks/image?repo=Jonghakseo/chrome-extension-boilerplate-react-vite" alt="All Contributors"/>
+<a href="https://github.com/Jonghakseo/R2CNN/graphs/contributors">
+  <img width="500px" src="https://contrib.rocks/image?repo=Jonghakseo/R2CNN" alt="All Contributors"/>
 </a>
 
 ---
