@@ -29,7 +29,7 @@
 >
 > https://github.com/user-attachments/assets/3b8e189f-6443-490e-a455-4f9570267f8c
 
-# ethreyayi
+# island
 
 - [Intro](#intro)
 - [Features](#features)
